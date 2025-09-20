@@ -33,8 +33,8 @@ Este es el centro de documentación oficial del proyecto, diseñado para central
 
 ## Product Backlog y Sprints
 
-*   **[6.1 Product Backlog (Historias de Usuario)](https://github.com/jangelmm/BibliotecaDigital/blob/03a082b6ac3facf81ba3d22db6b743b4a050ecb0/docs/ProductBacklog.md)** – Listado de funcionalidades planificadas.
+*   **[5.1 Product Backlog (Historias de Usuario)](https://github.com/jangelmm/BibliotecaDigital/blob/03a082b6ac3facf81ba3d22db6b743b4a050ecb0/docs/ProductBacklog.md)** – Listado de funcionalidades planificadas.
 
 ## FAQ y Limitaciones
 
-*   [[7.1 Preguntas Frecuentes|FAQ]] – Problemas comunes y soluciones.
+*   [[6.1 Preguntas Frecuentes|FAQ]] – Problemas comunes y soluciones.
