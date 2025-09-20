@@ -2,15 +2,15 @@
 
 ¡Bienvenido a la wiki de **BibliotecaDigital**! 
 
-Este es el centro de documentación oficial del proyecto. Aquí encontrarás toda la información necesaria para entender, instalar, usar y contribuir a este sistema de gestión para bibliotecas.
+Este es el centro de documentación oficial del proyecto, diseñado para centralizar toda la información necesaria para entender, instalar, usar y contribuir a este sistema de gestión para bibliotecas.
 
 ---
 
 ## Visión y Metodología
 
-*   [[1.1 Design Thinking|Design-Thinking]] – Cómo se definió el problema a resolver.
-*   [[1.2 Lean Startup|Lean-Startup]] – MVP y validación de hipótesis.
-*   [[1.3 Proceso de Desarrollo (Scrum)|Scrum]] – Metodología de trabajo en equipo.
+*   **[1.1 Design Thinking](/../../blob/main/docs/DesignThinking.md)** – Cómo se definió el problema a resolver.
+*   **[1.2 Lean Startup](/../../blob/main/docs/LearnStartup.md)** – MVP y validación de hipótesis.
+*   **[1.3 Proceso de Desarrollo (Scrum)](/../../blob/main/docs/Scrum.md)** – Metodología de trabajo en equipo.
 
 ## Guía para Colaboradores
 
@@ -31,15 +31,9 @@ Este es el centro de documentación oficial del proyecto. Aquí encontrarás tod
 *   [[4.2 Guía de Instalación|Instalación]] – Pasos detallados para la instalación.
 *   [[4.3 Guía de Uso|Guía-de-Uso]] – Cómo operar el sistema y sus funcionalidades principales.
 
-## Referencia Técnica
-
-*   [[5.1 Referencia de Clases Principales|Referencia-Técnica]] – Detalle de los componentes clave del sistema.
-*   [[5.2 Ejemplos Avanzados|Ejemplos-Avanzados]] – Casos de uso prácticos y completos.
-
 ## Product Backlog y Sprints
 
-*   [[6.1 Historias de Usuario|Historias-de-Usuario]] – Listado de funcionalidades planificadas.
-*   [[6.2 Planificación de Sprints|Sprints]] – Cronograma de trabajo y entregas.
+*   **[6.1 Product Backlog (Historias de Usuario)](/../../blob/main/docs/ProductBacklog.md)** – Listado de funcionalidades planificadas.
 
 ## FAQ y Limitaciones
 
