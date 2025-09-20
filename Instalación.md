@@ -141,4 +141,4 @@ BibliotecaDigital/
 
 ---
 
-Ahora tienes **BibliotecaDigital** funcionando en tu sistema. Puedes continuar con [4.3 Guía de Uso]()
+Ahora tienes **BibliotecaDigital** funcionando en tu sistema. Puedes continuar con [4.3 Guía de Uso|Guía de Uso]
