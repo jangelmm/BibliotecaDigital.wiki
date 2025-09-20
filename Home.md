@@ -8,9 +8,9 @@ Este es el centro de documentación oficial del proyecto, diseñado para central
 
 ## Visión y Metodología
 
-*   **[1.1 Design Thinking](https://github.com/jangelmm/BibliotecaDigital/blob/master/docs/DesignThinking.md)** – Cómo se definió el problema a resolver.
-*   **[1.2 Lean Startup](https://github.com/jangelmm/BibliotecaDigital/blob/main/docs/LearnStartup.md)** – MVP y validación de hipótesis.
-*   **[1.3 Proceso de Desarrollo (Scrum)](https://github.com/jangelmm/BibliotecaDigital/blob/main/docs/Scrum.md)** – Metodología de trabajo en equipo.
+*   **[1.1 Design Thinking](https://github.com/jangelmm/BibliotecaDigital/blob/03a082b6ac3facf81ba3d22db6b743b4a050ecb0/docs/DesignThinking.md)** – Cómo se definió el problema a resolver.
+*   **[1.2 Lean Startup](https://github.com/jangelmm/BibliotecaDigital/blob/03a082b6ac3facf81ba3d22db6b743b4a050ecb0/docs/LearnStartup.md)** – MVP y validación de hipótesis.
+*   **[1.3 Proceso de Desarrollo (Scrum)](https://github.com/jangelmm/BibliotecaDigital/blob/03a082b6ac3facf81ba3d22db6b743b4a050ecb0/docs/Scrum.md)** – Metodología de trabajo en equipo.
 
 ## Guía para Colaboradores
 
@@ -33,7 +33,7 @@ Este es el centro de documentación oficial del proyecto, diseñado para central
 
 ## Product Backlog y Sprints
 
-*   **[6.1 Product Backlog (Historias de Usuario)](https://github.com/jangelmm/BibliotecaDigital/blob/main/docs/ProductBacklog.md)** – Listado de funcionalidades planificadas.
+*   **[6.1 Product Backlog (Historias de Usuario)](https://github.com/jangelmm/BibliotecaDigital/blob/03a082b6ac3facf81ba3d22db6b743b4a050ecb0/docs/ProductBacklog.md)** – Listado de funcionalidades planificadas.
 
 ## FAQ y Limitaciones
 
