@@ -10,7 +10,7 @@ Este archivo es el **cerebro del proyecto Maven**. Funciona como una receta que 
 
 ### Responsabilidades Principales
 
-#### **🛒 Gestión de Dependencias**
+#### **Gestión de Dependencias**
 Es la "lista de compras" de todas las librerías externas que necesita el proyecto. Aquí se declaran dependencias clave como:
 
 - **jBCrypt**: La librería que usamos para el hashing seguro de contraseñas (`org.mindrot.jbcrypt`)
@@ -20,7 +20,7 @@ Es la "lista de compras" de todas las librerías externas que necesita el proyec
 - **FlatLaf**: Look and Feel moderno para la interfaz Swing
 - **AbsoluteLayout**: Layout manager específico de NetBeans
 
-#### **🔨 Configuración del Build**
+#### **Configuración del Build**
 Define cómo debe compilarse el proyecto. Por ejemplo, aquí se especifica que el código fuente está escrito en **Java 23** y se configura el plugin del compilador para que lo use.
 
 ### Estructura del `pom.xml`
