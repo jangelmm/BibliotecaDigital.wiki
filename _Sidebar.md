@@ -32,7 +32,7 @@
 ---
 
 #### **Gestión del Proyecto**
-*   [Product Backlog|Historias-de-Usuario](https://github.com/jangelmm/BibliotecaDigital/blob/03a082b6ac3facf81ba3d22db6b743b4a050ecb0/docs/ProductBacklog.md)
+*   [Product Backlog | Historias-de-Usuario](https://github.com/jangelmm/BibliotecaDigital/blob/03a082b6ac3facf81ba3d22db6b743b4a050ecb0/docs/ProductBacklog.md)
 
 ---
 
