@@ -13,10 +13,10 @@ Antes de empezar, asegúrate de tener instalado el siguiente software:
 
 
 * **Apache NetBeans IDE 19**: Este es el Entorno de Desarrollo Integrado (IDE) recomendado, ya que el proyecto está configurado para trabajar con él.
-    * [[Descargar Apache NetBeans 19](https://netbeans.apache.org/front/main/download/nb19/)]
+    * [Descargar Apache NetBeans 19](https://netbeans.apache.org/front/main/download/nb19/)
 
 * **Git**: El sistema de control de versiones que usamos para gestionar el código fuente.
-    * [[Descargar Git](https://git-scm.com/downloads)]
+    * [Descargar Git](https://git-scm.com/downloads)
 
 ---
 
