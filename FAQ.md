@@ -8,7 +8,7 @@ Errores más comunes que puedes encontrar en cada etapa del proceso, desde la co
 
 ### **Problema: El comando `git` no se reconoce en la terminal**
 - **Causa**: Git no está instalado o no está configurado en el PATH de tu sistema.
-- **Solución**: Asegúrate de haber instalado Git correctamente. Durante la instalación, la opción "Add to PATH" debe estar seleccionada. Puedes descargarlo desde la [[sección de configuración del entorno](https://claude.ai/chat/2.1-Configuracion-del-Entorno.md)](2.1-Configuracion-del-Entorno.md).
+- **Solución**: Asegúrate de haber instalado Git correctamente. Durante la instalación, la opción "Add to PATH" debe estar seleccionada. Puedes descargarlo desde la [[sección de configuración del entorno|Configuración del Entorno]].
 
 ### **Problema: El proyecto muestra errores al abrirlo en NetBeans (clases en rojo)**
 - **Causa**: Las dependencias de Maven no se han descargado.
@@ -189,6 +189,6 @@ Si después de revisar esta guía sigues teniendo problemas:
 1. **Revisa los logs completos** de la aplicación
 2. **Anota el mensaje de error exacto** que aparece
 3. **Documenta los pasos** que realizaste antes del error
-4. **Verifica tu configuración** contra los [[requisitos previos|Requisitos Previos]
-5. **Consulta la documentación** de [[Configuración del Entorno]
+4. **Verifica tu configuración** contra los [[requisitos previos|Requisitos Previos]]
+5. **Consulta la documentación** de [[Configuración del Entorno]]
 
