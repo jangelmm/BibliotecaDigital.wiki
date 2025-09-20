@@ -8,7 +8,7 @@ Este es el centro de documentación oficial del proyecto, diseñado para central
 
 ## Visión y Metodología
 
-*   **[1.1 Design Thinking](./docs/DesignThinking.md)** – Cómo se definió el problema a resolver.
+*   **[1.1 Design Thinking](docs/DesignThinking.md)** – Cómo se definió el problema a resolver.
 *   **[1.2 Lean Startup](./docs/LearnStartup.md)** – MVP y validación de hipótesis.
 *   **[1.3 Proceso de Desarrollo (Scrum)]./docs/Scrum.md)** – Metodología de trabajo en equipo.
 
