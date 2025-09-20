@@ -38,4 +38,3 @@ Este es el centro de documentación oficial del proyecto, diseñado para central
 ## FAQ y Limitaciones
 
 *   [[7.1 Preguntas Frecuentes|FAQ]] – Problemas comunes y soluciones.
-*   [[7.2 Limitaciones Conocidas|Limitaciones]] – Qué no hace el sistema (todavía).
