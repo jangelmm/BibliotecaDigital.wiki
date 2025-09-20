@@ -3,7 +3,7 @@
 ---
 
 #### **Visión y Metodología**
-*   [[Design Thinking|Design-Thinking]]
+*   [[Design Thinking|Design-Thinking](https://github.com/jangelmm/BibliotecaDigital/blob/03a082b6ac3facf81ba3d22db6b743b4a050ecb0/docs/DesignThinking.md)]
 *   [[Lean Startup|Lean-Startup]]
 *   [[Scrum|Scrum]]
 
