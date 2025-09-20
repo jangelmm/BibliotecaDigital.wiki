@@ -3,9 +3,9 @@
 ---
 
 #### **Visión y Metodología**
-*   [[Design Thinking|Design-Thinking](https://github.com/jangelmm/BibliotecaDigital/blob/03a082b6ac3facf81ba3d22db6b743b4a050ecb0/docs/DesignThinking.md)]
-*   [[Lean Startup|Lean-Startup]]
-*   [[Scrum|Scrum]]
+*   [Design Thinking|Design-Thinking](https://github.com/jangelmm/BibliotecaDigital/blob/03a082b6ac3facf81ba3d22db6b743b4a050ecb0/docs/DesignThinking.md)
+*   [Lean Startup](https://github.com/jangelmm/BibliotecaDigital/blob/03a082b6ac3facf81ba3d22db6b743b4a050ecb0/docs/LearnStartup.md)
+*   [Scrum](https://github.com/jangelmm/BibliotecaDigital/blob/03a082b6ac3facf81ba3d22db6b743b4a050ecb0/docs/Scrum.md)
 
 ---
 
@@ -32,14 +32,9 @@
 ---
 
 #### **Gestión del Proyecto**
-*   [[Historias de Usuario|Historias-de-Usuario]]
-*   [[Sprints|Sprints]]
-*   [[Roadmap|Roadmap]]
-*   [[Changelog|Changelog]]
+*   [Product Backlog|Historias-de-Usuario](https://github.com/jangelmm/BibliotecaDigital/blob/03a082b6ac3facf81ba3d22db6b743b4a050ecb0/docs/ProductBacklog.md)
 
 ---
 
 #### **Otros**
 *   [[FAQ|FAQ]]
-*   [[Créditos|Créditos]]
-*   [[Licencia|Licencia]]
