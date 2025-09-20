@@ -78,4 +78,4 @@ Antes de continuar con la instalación, confirma que tienes:
 
 ---
 
-Una vez que tengas estos dos componentes instalados y funcionando, estarás listo para continuar con [[4.2 Guía de Instalación]]
+Una vez que tengas estos dos componentes instalados y funcionando, estarás listo para continuar con [[Instalación]]
